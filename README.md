@@ -1,6 +1,6 @@
 # LiveArt — Browser-Based Image Editor
 
-[![Vercel](https://img.shields.io/badge/🌐%20Live%20Demo-Vercel-000?style=for-the-badge&logo=vercel&logoColor=white)](https://live-art.vercel.app)
+[![Vercel](https://img.shields.io/badge/🌐%20Live%20Demo-Vercel-000?style=for-the-badge&logo=vercel&logoColor=white)](https://tt-live-art.vercel.app/)
 
 > A professional, non-destructive browser-based image editor built for the printing industry. Adjust, crop, filter and export images at full resolution — without ever touching the original source.
 

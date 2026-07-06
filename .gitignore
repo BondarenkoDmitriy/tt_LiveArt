@@ -1,0 +1,52 @@
+# Dependencies (most important!)
+node_modules/
+.pnpm-store/
+
+# Build (folder containing the ready-to-use application)
+dist/
+dist-ssr/
+*.local
+
+# Vite cache
+.vite/
+.vite-temp/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Configuration files containing passwords
+.env
+.env.local
+.env.*.local
+*.env
+
+# Code editors
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*.swp
+*.swo
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# TS types and cache
+*.tsbuildinfo
+*.ts.map
+*.js.map
+
+# Other
+*.log
+coverage/
+.nyc_output/

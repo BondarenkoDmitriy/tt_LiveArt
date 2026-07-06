@@ -1,5 +1,7 @@
 # LiveArt — Browser-Based Image Editor
 
+[![Vercel](https://img.shields.io/badge/🌐%20Live%20Demo-Vercel-000?style=for-the-badge&logo=vercel&logoColor=white)](https://live-art.vercel.app)
+
 > A professional, non-destructive browser-based image editor built for the printing industry. Adjust, crop, filter and export images at full resolution — without ever touching the original source.
 
 ![LiveArt Editor](https://img.shields.io/badge/Vue-3.x-42b883?logo=vue.js) ![Vuetify](https://img.shields.io/badge/Vuetify-4.x-1867c0?logo=vuetify) ![TypeScript](https://img.shields.io/badge/TypeScript-5.x-3178c6?logo=typescript) ![Pinia](https://img.shields.io/badge/Pinia-3.x-ffd859?logo=pinia) ![License: MIT](https://img.shields.io/badge/License-MIT-green)
@@ -12,7 +14,7 @@
 npm i && npm run dev
 ```
 
-Then open [http://localhost:5173](http://localhost:5173) in your browser.
+Then open [http://localhost:5173](http://localhost:3000) in your browser.
 
 ---
 
